@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0_1.0-blue.svg?style=flat-square" alt="License: CC0 1.0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0_1.0_(list_and_data_only)-blue.svg?style=flat-square" alt="License: CC0 1.0, list and data only"></a>
 </p>
 
 # Awesome AI-coded videos
@@ -324,4 +324,4 @@ A same-prompt, cross-model comparison is worth more than another single-model de
 
 ## License
 
-[CC0 1.0](LICENSE)
+[CC0 1.0](LICENSE) covers only this list, its README and the data files written for this repository. The linked videos, prompts and posts belong to their creators and are not covered.
